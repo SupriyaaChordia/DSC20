@@ -1,0 +1,14 @@
+---
+:id: 260636140
+:submitters:
+- :name: Santiago Cardenas Rey
+  :email: scardenasrey@ucsd.edu
+- :name: Supriyaa Chordia
+  :email: schordia@ucsd.edu
+:created_at: !ruby/object:ActiveSupport::TimeWithZone
+  utc: 2024-08-04 17:25:34.593600000 Z
+  zone: !ruby/object:ActiveSupport::TimeZone
+    name: America/Los_Angeles
+  time: 2024-08-04 10:25:34.593600000 Z
+:status: processed
+:score: 96.0
